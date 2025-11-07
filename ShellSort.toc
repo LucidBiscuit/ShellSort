@@ -1,0 +1,6 @@
+## Interface: 11200
+## Title: ShellSort
+## Notes: Command-based bag sorter with alt-click exclusion, remembers between sessions
+## Author: YourName
+## SavedVariables: ShellSortDB
+ShellSort.lua
